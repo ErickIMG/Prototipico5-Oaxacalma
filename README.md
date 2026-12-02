@@ -17,7 +17,7 @@ El proyecto integra de forma práctica las 6 Unidades Curriculares de Aprendizaj
 
 ##  Organización del Repositorio
 Para facilitar la navegación y auditoría:
-*   `documentos/`: Contiene el informe final oficial, avances y la presentación del coloquio.
-*   `datos/`: Alberga el ciclo de vida del dato (desde fuentes oficiales crudas hasta matrices procesadas y bases SQLite).
-*   `src/`: Código fuente modularizado (almacenamiento, minería, modelos, optimización y visualización).
+*   `documentos/`: Contiene el informe técnico final, avances , la pres.entación del coloquio y la campaña.
+*   `datos/`: Alberga las datos y su ciclo de vida a través del proyecto 
+*   `src/`: Códigos usando a lo largo del proyecto
 *   `resultados/` y `figuras/`: Salidas de los modelos, métricas y gráficos generados para el informe.
