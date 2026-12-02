@@ -6,14 +6,14 @@ Este repositorio contiene el proyecto integrador del **Problema Prototípico (PP
 El objetivo principal es resolver la hiperconcentración turística en Oaxaca (donde más del 80% del turismo se concentra en solo tres destinos). Para ello, desarrollamos **OAXACALMA**, un Sistema de Soporte a la Decisión (DSS) que no solo promociona el estado, sino que utiliza datos para redistribuir los flujos turísticos hacia comunidades emergentes y condicionar la inversión publicitaria a los límites de capacidad de cada región.
 
 ##  Materias y Técnicas Aplicadas
-El proyecto integra de forma práctica las 6 Unidades Curriculares de Aprendizaje (UCAs) del semestre, resolviendo el problema desde distintas aristas:
+El proyecto integra de forma práctica las 6 Unidades Curriculares de Aprendizaje del semestre, aplicando las siguientes técnicas:
 
-*   **Almacenamiento de Grandes Volúmenes:** Gestión de datos históricos de DataTur mediante formatos columnar comprimido (Parquet) y consultas analíticas con DuckDB y SQLite.
-*   **Minería de Datos:** Descubrimiento de patrones de viaje usando el algoritmo Apriori (reglas de asociación) y análisis de redes de afinidad con NetworkX.
-*   **Machine Learning:** Implementación de Árboles de Decisión. Un clasificador con 90.4% de exactitud para alertar sobre la saturación turística, y un modelo de regresión (R² = 0.899) para proyectar la demanda futura.
-*   **Modelos Estocásticos:** Simulaciones de Monte Carlo (20,000 iteraciones) y modelos de teoría de colas para evaluar riesgos y la capacidad de carga en destinos.
-*   **Investigación de Operaciones:** Optimización matemática (programación lineal y entera) para asignar un presupuesto de $600,000 MXN, garantizando que el 40% se destine directamente a las comunidades.
-*   **Mercadotecnia Digital:** Diseño de una campaña enfocada en el "viajero consciente", ejecutada estratégicamente solo en aquellas zonas y temporadas que no están saturadas.
+*   **Almacenamiento de Grandes Volúmenes:** Arquitectura NIST de cinco capas, almacenamiento columnar en formato Parquet con compresión Snappy, consultas analíticas con DuckDB y modelo relacional indexado en SQLite.
+*   **Minería de Datos:** Algoritmo Apriori para reglas de asociación, Cadenas de Markov para transición de destinos y análisis de grafos de centralidad con NetworkX.
+*   **Machine Learning:** Regresión Logística como modelo base, Árbol de Decisión para clasificación con poda por costo-complejidad y Árbol de Regresión para proyección de demanda continua.
+*   **Modelos Estocásticos:** Simulación Monte Carlo para análisis de riesgo y Teoría de Colas con modelos M/M/s para líneas de espera.
+*   **Investigación de Operaciones:** Programación Lineal Continua para asignación presupuestal mensual y Programación Entera Binaria para selección de comunidades bajo restricciones de capacidad.
+*   **Mercadotecnia Digital:** Definición de Buyer Persona, diseño de embudo de conversión y estrategia de campaña condicionada por el semáforo analítico.que no están saturadas.
 
 ##  Organización del Repositorio
 Para facilitar la navegación y auditoría:
